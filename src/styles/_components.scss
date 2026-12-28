@@ -1,0 +1,83 @@
+@use './colors' as c;
+@use './mixins' as m;
+@use './animations' as a;
+
+* {
+    box-sizing: border-box;
+    margin: 0px;
+}
+
+body {
+    margin-left: 110px;
+    background-color: c.$home-primary;
+}
+
+header {
+    margin-top: 40px;
+    margin-bottom: 90px;
+}
+
+main {
+    @include m.centralise(column);
+    gap: 90px;
+}
+
+h1, h2 {
+    color: c.$primary-orange;
+    font-family: 'Nerko One';
+    line-height: 89%;
+}
+
+h1 {
+    font-size: 100px;
+}
+
+h2 {
+    font-size: 72px;
+}
+
+app-introduction {
+    @include m.centralise(row, center, start);
+    gap: 32px;
+    & p {
+        color: c.$card-color;
+        font-family: 'Mulish';
+        font-weight: 600;
+        font-size: 24px;
+    }
+}
+
+.intro {
+    &--left_side {
+        @include m.centralise(column, start, start);
+        gap: 40px;
+        width: 712px;
+
+        &__button {
+            @include m.button_style('Nokora', 700, 18px, black, c.$secondary-orange, 12px, 16px, 10px);
+        }
+    }
+    &--right_side {
+        position: relative;
+        &__ph {
+            @include m.svg_position(0px, 0px);
+            @include a.rotatePhone(3s);
+        }
+        &__bu {
+            @include m.svg_position(100px, 60px);
+            @include a.scaleBubble(3s);
+        }
+        &__ch {
+            @include m.svg_position(335px, 325px);
+            @include a.translateCheck(3s);
+        }
+        &__st {
+            @include m.svg_position(420px, 70px);
+            @include a.opacityStar(3s);
+        }
+        &__qu {
+            @include m.svg_position(0px, 370px);
+            @include a.rotateQuestion(3s);
+        }
+    }
+}

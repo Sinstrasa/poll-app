@@ -1,0 +1,44 @@
+@mixin rotatePhone ($time) {
+    animation: rotatePhone $time ease-in-out infinite;
+}
+
+@keyframes rotatePhone {
+    0%, 100% {transform: rotateY(0deg);}
+    50% {transform: rotateY(20deg);}
+}
+
+@mixin scaleBubble ($time) {
+    animation: scaleBubble $time ease-in-out infinite;
+}
+
+@keyframes scaleBubble {
+    0%, 100% {transform: scale(1);}
+    50% {transform: scale(1.1);}
+}
+
+@mixin translateCheck ($time) {
+    animation: translateCheck $time ease-in-out infinite;
+}
+
+@keyframes translateCheck {
+    0%, 100% {transform: translateX(0px);}
+    50% {transform: translateX(-25px);}
+}
+
+@mixin opacityStar ($time) {
+    animation: opacityStar $time ease-in-out infinite;
+}
+
+@keyframes opacityStar {
+    0%, 100% {opacity: 1;}
+    50% {opacity: 0.05;}
+}
+
+@mixin rotateQuestion ($time) {
+    animation: rotateQuestion $time ease-in-out infinite;
+}
+
+@keyframes rotateQuestion {
+    0%, 100% {transform: rotate(0deg);}
+    50% {transform: rotate(20deg);}
+}

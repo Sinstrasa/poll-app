@@ -1,0 +1,24 @@
+@mixin centralise ($direction: row, $justify: center, $align: start) {
+    display: flex;
+    flex-direction: $direction;
+    justify-content: $justify;
+    align-items: $align;
+}
+
+@mixin button_style ($textFont, $textWeight, $textSize, $textColor, $bgColor, $paddingTB, $paddingLR, $radius) {
+    padding: $paddingTB $paddingLR;
+    cursor: pointer;
+    background-color: $bgColor;
+    border: none;
+    border-radius: $radius;
+    color: $textColor;
+    font-family: $textFont;
+    font-weight: $textWeight;
+    font-size: $textSize;
+}
+
+@mixin svg_position($top, $left) {
+    position: absolute;
+    top: $top;
+    left: $left;
+}
