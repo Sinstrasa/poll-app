@@ -8,8 +8,8 @@
 }
 
 body {
-    margin-left: 110px;
     background-color: c.$home-primary;
+    padding: 0px max(calc(720px - 50%), 110px);
 }
 
 header {
@@ -19,12 +19,13 @@ header {
 
 main {
     @include m.centralise(column);
-    gap: 90px;
+    gap: 130px;
 }
 
-h1, h2 {
+h1,
+h2 {
     color: c.$primary-orange;
-    font-family: 'Nerko One';
+    font-family: 'Nerko One', sans-serif;
     line-height: 89%;
 }
 
@@ -36,12 +37,17 @@ h2 {
     font-size: 72px;
 }
 
+p {
+    font-size: 16px;
+}
+
 app-introduction {
-    @include m.centralise(row, center, start);
-    gap: 32px;
+    @include m.centralise(row, space-between, start);
+    width: 100dvh;
+
     & p {
         color: c.$card-color;
-        font-family: 'Mulish';
+        font-family: 'Mulish', sans-serif;
         font-weight: 600;
         font-size: 24px;
     }
@@ -55,29 +61,123 @@ app-introduction {
 
         &__button {
             @include m.button_style('Nokora', 700, 18px, black, c.$secondary-orange, 12px, 16px, 10px);
+
+            &:hover {
+                background-color: c.$primary-orange;
+            }
         }
     }
+
     &--right_side {
         position: relative;
+        right: 230px;
+
         &__ph {
             @include m.svg_position(0px, 0px);
             @include a.rotatePhone(3s);
         }
+
         &__bu {
             @include m.svg_position(100px, 60px);
             @include a.scaleBubble(3s);
         }
+
         &__ch {
             @include m.svg_position(335px, 325px);
             @include a.translateCheck(3s);
         }
+
         &__st {
             @include m.svg_position(420px, 70px);
             @include a.opacityStar(3s);
         }
+
         &__qu {
             @include m.svg_position(0px, 370px);
             @include a.rotateQuestion(3s);
+        }
+    }
+}
+
+button {
+    cursor: pointer;
+    border: none
+}
+
+app-surveys {
+    @include m.centralise(column, center, center);
+    gap: 50px;
+    width: 100%;
+}
+
+h3 {
+    color: c.$card-color;
+    font-family: 'Mulish', sans-serif;
+    font-weight: 500;
+    font-size: 32px
+}
+
+.surveys {
+    @include m.centralise(column);
+    gap: 40px;
+    width: 100%;
+}
+
+.soon_survey {
+    @include m.centralise(column, start, start);
+    gap: 60px;
+    padding: 40px 44px 60px 44px;
+    width: 320px;
+    height: 320px;
+    border-top-right-radius: 80px;
+    background-color: c.$card-color;
+
+    &--text {
+        display: flex;
+        flex-direction: column;
+        text-align: start;
+        gap: 8px;
+        height: 125px;
+
+        &__category {
+            font-family: 'Mulish', sans-serif;
+            font-weight: 600;
+        }
+    }
+
+    &--deadline {
+        padding: 3px 6px;
+        background-color: c.$secondary-orange;
+        border-top-right-radius: 14px;
+        font-family: 'Mulish';
+        font-weight: 500;
+    }
+
+    &:hover {
+        background-color: c.$card-hover;
+    }
+}
+
+h4 {
+    font-family: 'Mulish', sans-serif;
+    font-weight: 700;
+    font-size: 26px;
+}
+
+.sorted_surveys {
+    @include m.centralise(row, space-between, center);
+    width: 100%;
+
+    &--buttons {
+        @include m.centralise(row, center, center);
+        gap: 24px;
+
+        &__active {
+            @include m.button_style('Nokora', 400, 16px, black, c.$primary-orange, 2px, 10px, 20px);
+        }
+
+        &__past {
+            @include m.button_style('Nokora', 400, 16px, black, c.$unselected-orange, 2px, 10px, 20px);
         }
     }
 }

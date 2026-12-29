@@ -7,9 +7,7 @@
 
 @mixin button_style ($textFont, $textWeight, $textSize, $textColor, $bgColor, $paddingTB, $paddingLR, $radius) {
     padding: $paddingTB $paddingLR;
-    cursor: pointer;
     background-color: $bgColor;
-    border: none;
     border-radius: $radius;
     color: $textColor;
     font-family: $textFont;
