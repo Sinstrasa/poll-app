@@ -143,25 +143,21 @@ h3 {
             font-family: 'Mulish', sans-serif;
             font-weight: 600;
         }
+
+        &__title {
+            font-family: 'Mulish', sans-serif;
+            font-weight: 700;
+            font-size: 26px;
+        }
     }
 
     &--deadline {
-        padding: 3px 6px;
-        background-color: c.$secondary-orange;
-        border-top-right-radius: 14px;
-        font-family: 'Mulish';
-        font-weight: 500;
+        @include m.deadline_surveys;
     }
 
     &:hover {
         background-color: c.$card-hover;
     }
-}
-
-h4 {
-    font-family: 'Mulish', sans-serif;
-    font-weight: 700;
-    font-size: 26px;
 }
 
 .sorted_surveys {
@@ -180,4 +176,116 @@ h4 {
             @include m.button_style('Nokora', 400, 16px, black, c.$unselected-orange, 2px, 10px, 20px);
         }
     }
+}
+
+.dropdown {
+    @include m.centralise(column, center, center);
+    position: relative;
+
+    &--open {
+        @include m.centralise(row, center, center);
+        gap: 14px;
+        padding: 5px 10px;
+        background-color: transparent;
+        border-radius: 6px;
+
+        &>p {
+            font-family: 'Mulish', sans-serif;
+            font-weight: 700;
+            font-size: 18px;
+            color: c.$card-color;
+        }
+
+        &:hover {
+            background-color: c.$category-hover;
+
+             & >img {
+                content: url("/assets/arrow_drop_down_orange.png");
+             }
+        }
+    }
+
+    &--menu {
+        @include m.centralise(column, start, start);
+        gap: 8px;
+        position: absolute;
+        float: right;
+        top: 35px;
+        right: 0px;
+        padding: 8px 4px;
+        width: 206px;
+        height: 222px;
+        border-radius: 6px;
+        background-color: c.$card-color;
+    }
+}
+
+.option {
+    width: 100%;
+    list-style: none;
+
+    &>button {
+        @include m.centralise(row, start, start);
+        width: 100%;
+        background-color: transparent;
+        border-radius: 6px;
+        font-family: 'Mulish', sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+
+        &:hover {
+            background-color: c.$card-hover;
+        }
+    }
+}
+
+.all_surveys {
+    @include m.centralise(row, start, start);
+    gap: 16px;
+    margin-bottom: 166px;
+    width: 1042px;
+    height: 422px
+}
+
+.visible_survey {
+    @include m.centralise(column, start, start);
+    gap: 24px;
+    padding: 12px 20px;
+    width: 513px;
+    height: 130px;
+    border-radius: 5px;
+    border-top-right-radius: 50px;
+    background-color: c.$small-survey-bg;
+
+    &:hover {
+        background-color: c.$small-survey-hover;
+    }
+
+    &--text {
+        @include m.centralise (column, start, start);
+        gap: 8px;
+
+        &__category {
+            color: c.$secondary-orange;
+            font-family: 'Mulish', sans-serif;
+            font-weight: 500;
+            font-size: 16px;
+        }
+
+        &__title {
+            color: c.$card-color;
+            font-family: 'Mulish', sans-serif;
+            font-weight: 700;
+            font-size: 24px;
+        }
+    }
+
+    &--deadline {
+        @include m.deadline_surveys;
+    }
+}
+
+.helper_div {
+    @include m.centralise(row, end);
+    width: 100%;
 }

@@ -5,7 +5,7 @@
     <button class="soon_survey">
       <div class="soon_survey--text">
         <p class="soon_survey--text__category">Category</p>
-        <h4>Title</h4>
+        <h4 class="soon_survey--text__title">Title</h4>
       </div>
       <p class="soon_survey--deadline">Ends now</p>
     </button>
@@ -15,6 +15,31 @@
       <button class="sorted_surveys--buttons__active">Active Surveys</button>
       <button class="sorted_surveys--buttons__past">Past Surveys</button>
     </div>
-    <button>Sort By Category</button>
+    <div class="dropdown">
+      <button class="dropdown--open">
+        <p>Sort by categories</p>
+        <img src="./assets/arrow_drop_down_white.png" alt="Drop Down Icon">
+      </button>
+      <ul class="dropdown--menu">
+        <li class="option"><button>All Surveys</button></li>
+        <li class="option"><button>Team Activity</button></li>
+        <li class="option"><button>Health & Wellness</button></li>
+        <li class="option"><button>Gaming & Entertainment</button></li>
+        <li class="option"><button>Education & Learning</button></li>
+        <li class="option"><button>Lifestyle & Preferences</button></li>
+        <li class="option"><button>Technology & Innovation</button></li>
+      </ul>
+    </div>
+  </section>
+  <section class="all_surveys">
+    <button class="visible_survey">
+      <div class="visible_survey--text">
+        <p class="visible_survey--text__category">Category</p>
+        <h4 class="visible_survey--text__title">Title</h4>
+      </div>
+      <div class="helper_div">
+        <p class="visible_survey--deadline">Ends now</p>
+      </div>
+    </button>
   </section>
 </article>

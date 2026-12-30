@@ -10,7 +10,7 @@
     background-color: $bgColor;
     border-radius: $radius;
     color: $textColor;
-    font-family: $textFont;
+    font-family: $textFont, sans-serif;
     font-weight: $textWeight;
     font-size: $textSize;
 }
@@ -19,4 +19,12 @@
     position: absolute;
     top: $top;
     left: $left;
+}
+
+@mixin deadline_surveys {
+    padding: 3px 6px;
+    background-color: rgb(255, 207, 161);
+    border-top-right-radius: 14px;
+    font-family: 'Mulish', sans-serif;
+    font-weight: 500;
 }
