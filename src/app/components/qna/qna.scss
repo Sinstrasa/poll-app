@@ -1,0 +1,36 @@
+@use 'colors' as c;
+@use 'mixins' as m;
+
+* {
+    font-family: 'Mulish', sans-serif;
+}
+
+.status {
+    padding: 3px 12px 3px 8px;
+    font-weight: 600;
+    font-size: 16px;
+    border-top-right-radius: 14px;
+    background-color: c.$primary-orange;
+}
+
+.survey_information {
+    @include m.centralise(column, start, start);
+    gap: 8px;
+
+    &--dead_n_cat {
+        @include m.centralise(row, space-between, start);
+        width: 100%;
+    }
+
+    &--description {
+        font-weight: 500;
+        font-size: 16px;
+    }
+}
+
+h2 {
+    color: c.$survey-orange;
+    font-family: 'Nerko One';
+    font-weight: 400;
+    font-size: 56px;
+}

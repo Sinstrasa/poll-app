@@ -1,0 +1,22 @@
+@use 'colors' as c;
+@use 'mixins' as m;
+
+main {
+    @include m.centralise(row, center, none);
+    gap: 42px;
+    height: 761px;
+}
+
+app-qna {
+    @include m.centralise(column, start, start);
+    padding: 40px;
+    width: 702px;
+    background-color: c.$current-survey-bg;
+    border-top-right-radius: 160px;
+}
+
+app-result {
+    @include m.centralise(column, start, start);
+    gap: 20px;
+    width: 315px;
+}

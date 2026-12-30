@@ -1,0 +1,56 @@
+@use 'colors' as c;
+@use 'mixins' as m;
+@use 'animations' as a;
+
+h1 {
+    color: c.$primary-orange;
+    font-family: 'Nerko One', sans-serif;
+    line-height: 89%;
+    font-size: 100px;
+}
+
+.intro {
+    &--left_side {
+        @include m.centralise(column, start, start);
+        gap: 40px;
+        width: 712px;
+
+        &__button {
+            @include m.button_style('Nokora', 700, 18px, black, c.$secondary-orange, 12px, 16px, 10px);
+
+            &:hover {
+                background-color: c.$primary-orange;
+            }
+        }
+    }
+
+    &--right_side {
+        position: relative;
+        right: 230px;
+
+        &__ph {
+            @include m.svg_position(0px, 0px);
+            @include a.rotatePhone(3s);
+        }
+
+        &__bu {
+            @include m.svg_position(100px, 60px);
+            @include a.scaleBubble(3s);
+        }
+
+        &__ch {
+            @include m.svg_position(335px, 325px);
+            @include a.translateCheck(3s);
+        }
+
+        &__st {
+            @include m.svg_position(420px, 70px);
+            @include a.opacityStar(3s);
+        }
+
+        &__qu {
+            @include m.svg_position(0px, 370px);
+            @include a.rotateQuestion(3s);
+        }
+    }
+}
