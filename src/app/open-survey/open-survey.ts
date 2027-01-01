@@ -9,4 +9,6 @@ import { Result } from '../components/result/result';
   styleUrl: './open-survey.scss',
   templateUrl: './open-survey.html',
 })
-export class OpenSurvey {}
+export class OpenSurvey {
+  
+}

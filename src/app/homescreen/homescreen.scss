@@ -1,4 +1,17 @@
+@use 'colors' as c;
 @use 'mixins' as m;
+
+:host {
+    display: block;
+    padding: 0px max(calc(720px - 50%), 110px);
+    min-height: 100dvh;
+    background-color: c.$home-primary;
+}
+
+header {
+    padding-top: 40px;
+    padding-bottom: 90px;
+}
 
 main {
     @include m.centralise(column);

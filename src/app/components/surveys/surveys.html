@@ -2,13 +2,13 @@
 <article class="surveys">
   <h3>Ending soon surveys</h3>
   <section>
-    <button class="soon_survey">
+    <a routerLink="/survey" class="soon_survey">
       <div class="soon_survey--text">
         <p class="soon_survey--text__category">Category</p>
         <h4 class="soon_survey--text__title">Title</h4>
       </div>
       <p class="soon_survey--deadline">Ends now</p>
-    </button>
+    </a>
   </section>
   <section class="sorted_surveys">
     <div class="sorted_surveys--buttons">
@@ -32,7 +32,7 @@
     </div>
   </section>
   <section class="all_surveys">
-    <button class="visible_survey">
+    <a routerLink="/survey" class="visible_survey">
       <div class="visible_survey--text">
         <p class="visible_survey--text__category">Category</p>
         <h4 class="visible_survey--text__title">Title</h4>
@@ -40,6 +40,6 @@
       <div class="helper_div">
         <p class="visible_survey--deadline">Ends now</p>
       </div>
-    </button>
+    </a>
   </section>
 </article>

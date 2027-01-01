@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { Router } from '@angular/router';
 
 @Component({
   imports: [],
@@ -7,13 +8,12 @@ import { Component } from '@angular/core';
   templateUrl: './title.html',
 })
 export class Title {
-  path: string = '';
+  private router = inject(Router);
+  path: string = this.router.url;
   titleSrc: string = './assets/title_orange.png';
+  
   ngOnInit() {
-    if (this.path != '') {
-      let title = document.getElementById('headerTitle') as HTMLImageElement;
-      title.src = './assets/title_purple.png';
-    }
+    if (this.path != '/') this.titleSrc = './assets/title_purple.png';
+    else this.titleSrc = './assets/title_orange.png';
   }
-
 }

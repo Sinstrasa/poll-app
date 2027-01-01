@@ -1,9 +1,19 @@
 @use 'colors' as c;
 @use 'mixins' as m;
 
+:host {
+    display: block;
+    padding: 0px max(calc(720px - 50%), 110px);
+    height: 100dvh;
+}
+
+header {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
 main {
-    @include m.centralise(row, center, none);
-    gap: 42px;
+    @include m.centralise(row, space-between, normal);
     height: 761px;
 }
 
