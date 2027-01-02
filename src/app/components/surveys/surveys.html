@@ -16,11 +16,11 @@
       <button class="sorted_surveys--buttons__past">Past Surveys</button>
     </div>
     <div class="dropdown">
-      <button class="dropdown--open">
+      <button [style.backgroundColor]="dropdownBg" class="dropdown--open" (click)="openDropdown()">
         <p>Sort by categories</p>
-        <img src="./assets/arrow_drop_down_white.png" alt="Drop Down Icon">
+        <img [style.transform]="dropdownTurn" src="{{ dropdownArrow }}" alt="Drop Down Icon" />
       </button>
-      <ul class="dropdown--menu">
+      <ul [style.display]="dropdownDisplay" class="dropdown--menu">
         <li class="option"><button>All Surveys</button></li>
         <li class="option"><button>Team Activity</button></li>
         <li class="option"><button>Health & Wellness</button></li>

@@ -1,0 +1,82 @@
+<article class="intro">
+  <p class="status">Draft</p>
+  <section class="draft">
+    <h2>Create new survey</h2>
+    <a class="close" href="">Cancel <img src="./assets/close_white.png" alt="" /></a>
+  </section>
+</article>
+<form class="new_survey">
+  <article class="new_survey__top">
+    <section class="new_survey__top--left">
+      <div class="survey_name">
+        <p>Survey name</p>
+        <div class="survey_name__input">
+          <input class="text_input__name" type="text" />
+          <button><img src="./assets/delete.png" alt="" /></button>
+        </div>
+      </div>
+      <div class="dead_n_cat">
+        <div class="survey_dead_n_cat">
+          <p>Set end date <span>(optional)</span></p>
+          <div class="survey_dead_n_cat__input">
+            <input class="text_input__date" type="text" />
+            <button><img src="./assets/delete.png" alt="" /></button>
+          </div>
+        </div>
+        <button>
+          <p>Choose category</p>
+          <img src="./assets/arrow_drop_down_white.png" alt="" />
+        </button>
+      </div>
+    </section>
+    <section class="new_survey__top--right">
+      <p>Describing text <span>(optional)</span></p>
+      <div class="survey_description__input">
+        <input class="text_input__description" type="text" />
+        <button><img src="./assets/delete.png" alt="" /></button>
+      </div>
+    </section>
+  </article>
+  <article class="new_survey__bottom">
+    <section class="question_answers">
+      <div class="survey_question">
+        <div class="survey_question__intro">
+          <p>1. Question</p>
+          <button><img src="./assets/delete.png" alt="" /></button>
+        </div>
+        <input class="text_input__question" type="text" />
+      </div>
+      <section class="answers">
+        <div class="answers__intro">
+          <p>Answers</p>
+          <div class="answers__intro--checkbox">
+            <input type="checkbox" name="" id="" />
+            <p>Allow multiple answers.</p>
+          </div>
+        </div>
+        <section class="answers__form">
+          <div class="answers__form--input">
+            <p>A.</p>
+            <input class="text_input__answer" type="text" />
+            <button><img src="./assets/delete.png" alt="" /></button>
+          </div>
+          <div class="answers__form--input">
+            <p>B.</p>
+            <input class="text_input__answer" type="text" />
+            <button><img src="./assets/delete.png" alt="" /></button>
+          </div>
+        </section>
+        <button>
+          <p>Add answer <img src="./assets/add_circle_white.png" alt="" /></p>
+        </button>
+      </section>
+    </section>
+    <button>
+      <p>Add next question</p>
+      <img src="./assets/add_circle_white.png" alt="" />
+    </button>
+  </article>
+</form>
+<div class="helper_div">
+  <button>Publish</button>
+</div>

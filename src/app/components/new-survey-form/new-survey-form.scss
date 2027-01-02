@@ -1,0 +1,159 @@
+@use 'colors' as c;
+@use 'mixins' as m;
+
+* {
+    font-family: 'Mulish', sans-serif;
+}
+
+.intro {
+    @include m.centralise(column, start);
+    width: 100%;
+}
+
+.draft {
+    @include m.centralise(row, space-between, end);
+    width: 100%;
+}
+
+h2 {
+    color: c.$survey-orange;
+    font-family: 'Nerko One', sans-serif;
+    font-weight: 400;
+    font-size: 56px;
+}
+
+.close {
+    @include m.button_style('Nokora', 700, 16px, c.$card-color, c.$button-hover, 8px, 12px, 10px);
+    @include m.centralise(row, start, center);
+    gap: 10px;
+
+    &:hover {
+        background-color: c.$button-bg;
+    }
+}
+
+.new_survey {
+    @include m.centralise(column, start, start);
+    gap: 64px;
+    padding: 40px 32px;
+    width: 100%;
+    border-radius: 5px;
+    border-top-right-radius: 80px;
+    background-color: c.$dialog-board-bg;
+
+    & p {
+        color: white;
+    }
+
+    &__top {
+        @include m.centralise(row, space-between, start);
+        width: 100%;
+
+        &--left {
+            @include m.centralise(column, start, start);
+            gap: 8px;
+        }
+
+        &--right {
+            @include m.centralise(column, start, start);
+            gap: 4px;
+        }
+    }
+}
+
+.survey_name,
+.survey_dead_n_cat,
+.survey_description {
+    @include m.centralise(column, start, start);
+    gap: 4px;
+
+    &__input {
+        @include m.centralise(row, start, start);
+        gap: 8px;
+    }
+}
+
+.dead_n_cat {
+    @include m.centralise(row, start, end);
+    gap: 12px;
+    width: 100%;
+}
+
+.question_answers {
+    @include m.centralise(column, start, start);
+    gap: 24px;
+    width: 430px;
+}
+
+.survey_question {
+    @include m.centralise(column, start, start);
+    gap: 8px;
+
+    &__intro {
+        @include m.centralise(row, space-between, start);
+        gap: 4px;
+        width: 100%;
+    }
+}
+
+.answers {
+    @include m.centralise(column, start, start);
+    gap: 16px;
+    width: 100%;
+
+    &__intro {
+        @include m.centralise(row, space-between, start);
+        width: 100%;
+
+        &--checkbox {
+            @include m.centralise(row, start, center);
+            gap: 4px;
+        }
+    }
+
+    &__form {
+        @include m.centralise(column, start, start);
+        gap: 8px;
+        width: 100%;
+
+        &--input {
+            @include m.centralise(row, space-between, center);
+            width: 100%;
+        }
+    }
+}
+
+input {
+    padding: 7px 13px;
+    height: 37px;
+    border-radius: 5px;
+    border-top-right-radius: 20px;
+}
+
+.text_input {
+    &__name {
+        width: 430px;
+    }
+
+    &__description {
+        width: 420px;
+        height: 110px;
+    }
+
+    &__date {
+        width: 222px;
+    }
+
+    &__question {
+        width: 430px;
+    }
+
+    &__answer {
+        width: 363px;
+    }
+}
+
+.helper_div {
+    @include m.centralise(row, end);
+    width: 100%;
+}
